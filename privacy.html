@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intake - Privacy Policy</title>
+    <style>
+        :root {
+            --bg: #0a0a0a;
+            --surface: #141414;
+            --text: #e5e5e5;
+            --text-muted: #888;
+            --accent: #22c55e;
+            --border: #262626;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 
+                         'Helvetica Neue', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 2rem 1rem;
+        }
+        
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .logo {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+        
+        h1 {
+            font-size: 1.75rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        
+        .date {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin: 2.5rem 0 1rem;
+            color: var(--accent);
+        }
+        
+        h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin: 1.5rem 0 0.75rem;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+            color: var(--text);
+        }
+        
+        ul, ol {
+            margin: 1rem 0 1rem 1.5rem;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .highlight {
+            background: var(--surface);
+            border-left: 3px solid var(--accent);
+            padding: 1rem 1.25rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .highlight strong {
+            color: var(--accent);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            font-size: 0.9rem;
+        }
+        
+        th, td {
+            padding: 0.75rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        th {
+            background: var(--surface);
+            color: var(--accent);
+            font-weight: 600;
+        }
+        
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        hr {
+            border: none;
+            border-top: 1px solid var(--border);
+            margin: 2rem 0;
+        }
+        
+        footer {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+        
+        @media (max-width: 600px) {
+            body { padding: 1rem; }
+            .logo { font-size: 2rem; }
+            h1 { font-size: 1.5rem; }
+            table { font-size: 0.8rem; }
+            th, td { padding: 0.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Intake</div>
+            <h1>Privacy Policy</h1>
+            <p class="date">Effective Date: December 4, 2024</p>
+        </header>
+
+        <main>
+            <p>Intake ("we," "our," or "us") is committed to protecting your privacy. 
+            This Privacy Policy explains how we collect, use, and safeguard your 
+            information when you use our iOS application.</p>
+
+            <h2>1. Information We Collect</h2>
+            
+            <h3>1.1 Information You Provide</h3>
+            <p><strong>Profile Information</strong></p>
+            <ul>
+                <li>Height, weight, age, and biological sex</li>
+                <li>Fitness goals and activity level</li>
+                <li>Dietary restrictions and preferences</li>
+                <li>Custom macro targets (if set)</li>
+            </ul>
+            
+            <p><strong>Food & Nutrition Data</strong></p>
+            <ul>
+                <li>Meal entries and food items you log</li>
+                <li>Photos of food you choose to analyze</li>
+                <li>Custom foods you create in the database</li>
+            </ul>
+
+            <h3>1.2 Information from Apple Health (Optional)</h3>
+            <p>With your explicit permission, Intake can read the following from 
+            Apple HealthKit:</p>
+            <ul>
+                <li>Height</li>
+                <li>Weight (body mass)</li>
+                <li>Date of birth (to calculate age)</li>
+                <li>Biological sex</li>
+            </ul>
+            
+            <div class="highlight">
+                <strong>Important:</strong> We only READ this data to pre-fill your 
+                profile. We do NOT write to or modify your Apple Health data.
+            </div>
+
+            <h3>1.3 Automatically Collected Information</h3>
+            <ul>
+                <li>AI analysis request counts (for usage limits)</li>
+                <li>App feature usage (stored locally only)</li>
+                <li>Subscription status via Apple's StoreKit</li>
+            </ul>
+
+            <h2>2. How We Use Your Information</h2>
+            
+            <h3>2.1 AI-Powered Food Analysis</h3>
+            <p>When you photograph food or describe meals:</p>
+            <ul>
+                <li>Images/text are sent to OpenAI's API for nutritional analysis</li>
+                <li>Analysis results are returned and displayed in the app</li>
+                <li>Results may be cached temporarily on your device</li>
+            </ul>
+            
+            <div class="highlight">
+                <strong>Photos are NOT permanently stored on any server.</strong>
+            </div>
+
+            <h3>2.2 Personalized Nutrition Recommendations</h3>
+            <p>Your profile data is used to calculate personalized macro and 
+            calorie targets, generate AI-powered meal recommendations, and track 
+            progress toward your nutrition goals.</p>
+
+            <h2>3. Data Storage & Security</h2>
+            
+            <div class="highlight">
+                <strong>All your personal data is stored locally on your device</strong>, 
+                including user profile, meal entries, food database, and progress history.
+            </div>
+            
+            <p>We use Apple's SwiftData framework with encryption at rest.</p>
+            
+            <h3>What We Do NOT Store</h3>
+            <ul>
+                <li>We do NOT maintain user accounts on external servers</li>
+                <li>We do NOT store your photos on any server</li>
+                <li>We do NOT have access to your Apple Health data beyond the initial read</li>
+                <li>We do NOT collect personally identifiable information</li>
+            </ul>
+
+            <h2>4. Third-Party Services</h2>
+            
+            <h3>4.1 OpenAI</h3>
+            <ul>
+                <li><strong>Purpose:</strong> AI-powered food photo analysis</li>
+                <li><strong>Data Shared:</strong> Food photos and meal descriptions 
+                    (only when you request analysis)</li>
+                <li><strong>Retention:</strong> OpenAI processes requests in real-time; 
+                    refer to <a href="https://openai.com/privacy" target="_blank">
+                    OpenAI's Privacy Policy</a></li>
+            </ul>
+
+            <h3>4.2 Apple Services</h3>
+            <ul>
+                <li><strong>App Store / StoreKit:</strong> Subscription management</li>
+                <li><strong>HealthKit:</strong> Optional health data import</li>
+            </ul>
+            
+            <p>We do NOT share your data with any other third parties, advertisers, 
+            or data brokers.</p>
+
+            <h2>5. Your Privacy Rights</h2>
+            
+            <h3>Access & Control</h3>
+            <ul>
+                <li>View all your data directly within the app</li>
+                <li>Edit or delete any meal entries or foods</li>
+                <li>Modify your profile information at any time</li>
+                <li>Revoke HealthKit permissions in iOS Settings</li>
+            </ul>
+
+            <h3>Data Deletion</h3>
+            <p>To delete all your data, simply delete the Intake app from your device. 
+            Since we don't maintain external accounts or servers, deleting the app 
+            removes all your data.</p>
+
+            <h2>6. Data Summary</h2>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Data Type</th>
+                        <th>Stored Where</th>
+                        <th>Shared With</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Profile (height, weight, goals)</td>
+                        <td>Your device only</td>
+                        <td>Not shared</td>
+                    </tr>
+                    <tr>
+                        <td>Meal entries & foods</td>
+                        <td>Your device only</td>
+                        <td>Not shared</td>
+                    </tr>
+                    <tr>
+                        <td>Food photos for analysis</td>
+                        <td>Sent to OpenAI, not stored</td>
+                        <td>OpenAI (processing only)</td>
+                    </tr>
+                    <tr>
+                        <td>HealthKit data</td>
+                        <td>Read once, stored locally</td>
+                        <td>Not shared</td>
+                    </tr>
+                    <tr>
+                        <td>Payment info</td>
+                        <td>Apple handles directly</td>
+                        <td>Apple only</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>7. Contact Us</h2>
+            <p>If you have questions about this Privacy Policy:</p>
+            <p><strong>Email:</strong> <a href="mailto:privacy@intakeapp.com">privacy@intakeapp.com</a></p>
+
+            <hr>
+
+            <p><em>This privacy policy complies with Apple's App Store Review 
+            Guidelines and applicable privacy laws including CCPA. We do NOT 
+            sell your personal information.</em></p>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Intake. All rights reserved.</p>
+            <p>Last updated: December 4, 2024</p>
+        </footer>
+    </div>
+</body>
+</html>
+
